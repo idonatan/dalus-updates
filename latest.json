@@ -1,13 +1,13 @@
 {
-  "version": "0.5.7",
-  "code": 21,
+  "version": "0.5.8",
+  "code": 22,
   "date": "2026-12-25",
   "notes": {
-    "he": "הכנסה לשעה ברורה יותר: \"עד עכשיו\" מול התכנון, ואזהרה לפני שהשעות המתוכננות נגמרות. בחירת יום בלוח שנה, שיתוף קובץ גיבוי, איפוס, הגדרות פשוטות יותר וחץ חזרה אחד.",
-    "en": "Clearer earnings per hour: so far against the plan, and a heads-up before the planned hours run out. Pick the day on a calendar, share a backup file, reset, simpler settings and a single Back arrow.",
-    "ru": "Понятнее доход в час: «пока» против плана и предупреждение до того, как закончатся плановые часы. Выбор дня в календаре, отправка файла копии, сброс, более простые настройки и одна стрелка «Назад».",
-    "es": "Ingreso por hora más claro: hasta ahora frente a lo previsto, y un aviso antes de que se acaben las horas previstas. Elige el día en un calendario, comparte una copia de seguridad, restablece, ajustes más simples y una sola flecha Atrás."
+    "he": "מע\"מ: קובעים אחוז בהגדרות, ובכל פרויקט בוחרים אם המחיר כולל מע\"מ. ההכנסה לשעה מחושבת בלי מע\"מ. וגם התראה כשטיימר רץ מגיע ל־80% ול־100% מהשעות המתוכננות, גם כשהאפליקציה סגורה.",
+    "en": "VAT: set your rate in Settings and choose per project whether the price includes it. Income per hour is figured before VAT. Plus a notice when a running timer reaches 80% and 100% of the planned hours, even with the app closed.",
+    "ru": "НДС: задайте ставку в настройках и выберите для каждого проекта, включает ли цена НДС. Доход в час считается без НДС. А ещё уведомление, когда идущий таймер доходит до 80% и 100% плановых часов, даже если приложение закрыто.",
+    "es": "IVA: fija tu tipo en Ajustes y elige en cada proyecto si el precio lo incluye. El ingreso por hora se calcula sin IVA. Además, un aviso cuando un temporizador en marcha llega al 80 % y al 100 % de las horas previstas, incluso con la app cerrada."
   },
   "url": "https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk",
-  "sha256": "7af40a3978c323456bfd29807cb0cdb5214dc96a2375b7f905bab6d63af29d06"
+  "sha256": "5842bded70d04706e329c1652d2c822cd46111f0576627081edd59a6054b38cc"
 }
