@@ -1,13 +1,13 @@
 {
-  "version": "0.5.6",
-  "code": 20,
+  "version": "0.5.7",
+  "code": 21,
   "date": "2026-12-25",
   "notes": {
-    "he": "באפיון הראשוני יש מדד שלבים וחץ חזרה, ובמסך אודות השם המלא של היוצר.",
-    "en": "First-run setup shows the step you are on and lets you go back. About shows the creator's full name.",
-    "ru": "При первой настройке видно текущий шаг и можно вернуться назад. В разделе «О приложении» указано полное имя автора.",
-    "es": "La configuración inicial muestra el paso actual y permite volver atrás. Acerca de muestra el nombre completo del creador."
+    "he": "הכנסה לשעה ברורה יותר: \"עד עכשיו\" מול התכנון, ואזהרה לפני שהשעות המתוכננות נגמרות. בחירת יום בלוח שנה, שיתוף קובץ גיבוי, איפוס, הגדרות פשוטות יותר וחץ חזרה אחד.",
+    "en": "Clearer earnings per hour: so far against the plan, and a heads-up before the planned hours run out. Pick the day on a calendar, share a backup file, reset, simpler settings and a single Back arrow.",
+    "ru": "Понятнее доход в час: «пока» против плана и предупреждение до того, как закончатся плановые часы. Выбор дня в календаре, отправка файла копии, сброс, более простые настройки и одна стрелка «Назад».",
+    "es": "Ingreso por hora más claro: hasta ahora frente a lo previsto, y un aviso antes de que se acaben las horas previstas. Elige el día en un calendario, comparte una copia de seguridad, restablece, ajustes más simples y una sola flecha Atrás."
   },
   "url": "https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk",
-  "sha256": "39e24bc1d111d4773971faec1a545a8475072e041c701274434fbf1148e27210"
+  "sha256": "7af40a3978c323456bfd29807cb0cdb5214dc96a2375b7f905bab6d63af29d06"
 }
