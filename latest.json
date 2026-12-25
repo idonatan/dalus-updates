@@ -1,13 +1,13 @@
 {
-  "version": "0.5.5",
-  "code": 19,
+  "version": "0.5.6",
+  "code": 20,
   "date": "2026-12-25",
   "notes": {
-    "he": "מסך אודות, ובדיקה אם יש גרסה חדשה.",
-    "en": "An About screen, and a check for a newer version.",
-    "ru": "Экран «О приложении» и проверка новой версии.",
-    "es": "Pantalla Acerca de y comprobación de versión nueva."
+    "he": "באפיון הראשוני יש מדד שלבים וחץ חזרה, ובמסך אודות השם המלא של היוצר.",
+    "en": "First-run setup shows the step you are on and lets you go back. About shows the creator's full name.",
+    "ru": "При первой настройке видно текущий шаг и можно вернуться назад. В разделе «О приложении» указано полное имя автора.",
+    "es": "La configuración inicial muestra el paso actual y permite volver atrás. Acerca de muestra el nombre completo del creador."
   },
   "url": "https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk",
-  "sha256": "efb09ea257081942579283bc7ecee145db0ee10492ca09d705c16a8f4f185a6a"
+  "sha256": "39e24bc1d111d4773971faec1a545a8475072e041c701274434fbf1148e27210"
 }
