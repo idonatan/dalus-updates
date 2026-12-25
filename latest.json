@@ -1,0 +1,13 @@
+{
+  "version": "0.5.5",
+  "code": 19,
+  "date": "2026-12-25",
+  "notes": {
+    "he": "מסך אודות, ובדיקה אם יש גרסה חדשה.",
+    "en": "An About screen, and a check for a newer version.",
+    "ru": "Экран «О приложении» и проверка новой версии.",
+    "es": "Pantalla Acerca de y comprobación de versión nueva."
+  },
+  "url": "https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk",
+  "sha256": "8f0b27cb9eddeaa7efb13cc32868b52a30cff89b0d9bd350683cf0c48471d2a1"
+}
