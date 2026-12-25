@@ -12,7 +12,7 @@ The Dalus app reads it to tell whether a newer version is out. It holds no code 
 
 ## Download
 
-The latest Dalus for Android is always at:
+The latest Dalus for Android is always at (one file for phones and for the Android emulator on a PC):
 https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk
 
 Android will ask once to allow installing apps from the browser or file manager you use.
