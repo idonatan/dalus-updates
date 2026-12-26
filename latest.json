@@ -1,13 +1,13 @@
 {
-  "version": "0.5.8",
-  "code": 22,
-  "date": "2026-12-25",
+  "version": "0.5.9",
+  "code": 23,
+  "date": "2026-12-26",
   "notes": {
-    "he": "מע\"מ: קובעים אחוז בהגדרות, ובכל פרויקט בוחרים אם המחיר כולל מע\"מ. ההכנסה לשעה מחושבת בלי מע\"מ. וגם התראה כשטיימר רץ מגיע ל־80% ול־100% מהשעות המתוכננות, גם כשהאפליקציה סגורה.",
-    "en": "VAT: set your rate in Settings and choose per project whether the price includes it. Income per hour is figured before VAT. Plus a notice when a running timer reaches 80% and 100% of the planned hours, even with the app closed.",
-    "ru": "НДС: задайте ставку в настройках и выберите для каждого проекта, включает ли цена НДС. Доход в час считается без НДС. А ещё уведомление, когда идущий таймер доходит до 80% и 100% плановых часов, даже если приложение закрыто.",
-    "es": "IVA: fija tu tipo en Ajustes y elige en cada proyecto si el precio lo incluye. El ingreso por hora se calcula sin IVA. Además, un aviso cuando un temporizador en marcha llega al 80 % y al 100 % de las horas previstas, incluso con la app cerrada."
+    "he": "תיק לקוח: כל הפרויקטים של לקוח אחד, השעות, הכסף שהתקבל, מה שעוד חייבים לך וההכנסה לשעה. ובריטיינר, כרטיס \"החודש\" עם השעות שנוצלו מתוך הכלולות, האם החודש שולם, והתראה ליד המגבלה. אפשר גם לשנות שם של לקוח או לאחד שני שמות.",
+    "en": "Client file: all of one client's projects, hours, money received, money still owed and income per hour. On a retainer, a \"This month\" card shows hours used of those included, whether this month was paid, and gives a notice near the limit. You can also rename a client or join two names into one.",
+    "ru": "Карточка клиента: все проекты одного клиента, часы, полученные деньги, остаток долга и доход в час. Для абонемента карточка «Этот месяц»: использованные часы из включённых, оплачен ли месяц, и уведомление у предела. Клиента можно переименовать или объединить два имени.",
+    "es": "Ficha de cliente: todos los proyectos de un cliente, horas, dinero recibido, lo que aún te debe e ingreso por hora. En una iguala, una tarjeta «Este mes» con las horas usadas de las incluidas, si el mes está pagado y un aviso cerca del límite. También puedes renombrar un cliente o unir dos nombres."
   },
   "url": "https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk",
-  "sha256": "5842bded70d04706e329c1652d2c822cd46111f0576627081edd59a6054b38cc"
+  "sha256": "0c7cdb7e037dcf09324ebd87f1596e40296296cae8b40b4612fc1a30822fa36a"
 }
