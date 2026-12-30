@@ -1,13 +1,13 @@
 {
-  "version": "0.5.10",
-  "code": 24,
-  "date": "2026-12-27",
+  "version": "0.5.12",
+  "code": 26,
+  "date": "2026-12-30",
   "notes": {
-    "he": "הכנסה לשעה ברורה יותר בתחילת פרויקט במחיר קבוע: עד שנרשמות חצי מהשעות המתוכננות מוצג התעריף לפי התכנון. סכומים עם סימן מטבע מתקבלים, החיפוש מוצא שמות גם בלי ניקוד או סימנים כמו é, ותוקנו כמה ניסוחים והודעת ביטול שנשארה על המסך.",
-    "en": "Clearer income per hour at the start of a fixed-price project: until half the planned hours are recorded, the planned rate is shown. Amounts with a currency sign are accepted, search finds names without accents, and some wording and a leftover undo bar were fixed.",
-    "ru": "Понятнее доход в час в начале проекта с фиксированной ценой: пока не учтена половина плановых часов, показывается ставка по плану. Суммы со знаком валюты принимаются, поиск находит имена без диакритики, исправлены формулировки и оставшаяся панель отмены.",
-    "es": "Ingreso por hora más claro al empezar un proyecto de precio fijo: hasta registrar la mitad de las horas previstas se muestra la tarifa prevista. Se aceptan importes con símbolo de moneda, la búsqueda encuentra nombres sin acentos y se corrigieron textos y una barra de deshacer que quedaba."
+    "he": "אפשר לבטל שמירת טיימר במשך 12 שניות, והזמן חוזר לשעון בהשהיה. \"שמירת גיבוי\" עובדת בכל תיקייה שאנדרואיד מציע, כולל הורדות. טופס או פרויקט ששונו שואלים לפני סגירה, פרויקטים שהסתיימו מראים אם שולמו, ומסך הפרויקט פותח בהכנסה לשעה ובצעד הבא. \"דילוג\" בסיור מגיע לשלב האחרון, ואפשר לפתוח את הסיור מחדש מההגדרות.",
+    "en": "A saved timer can be undone for 12 seconds and goes back on the clock, paused. Save backup works in any folder Android offers, Downloads included. Changed forms and projects ask before closing, finished projects show whether they were paid, and the project screen opens with income per hour and the next step. Skip in the tour goes to the last step, and the tour can be reopened from Settings.",
+    "ru": "Сохранённый таймер можно отменить в течение 12 секунд, время вернётся на паузе. «Сохранить копию» работает в любой папке, которую предлагает Android, включая «Загрузки». Изменённые формы и проекты спрашивают перед закрытием, завершённые проекты показывают, оплачены ли они, а экран проекта начинается с дохода в час и следующего шага. «Пропустить» в обучении ведёт к последнему шагу, обучение можно открыть снова в настройках.",
+    "es": "Un temporizador guardado se puede deshacer durante 12 segundos y vuelve al reloj en pausa. Guardar copia funciona en cualquier carpeta que ofrezca Android, incluida Descargas. Los formularios y proyectos con cambios preguntan antes de cerrar, los proyectos terminados muestran si se cobraron y la pantalla del proyecto empieza con el ingreso por hora y el siguiente paso. Saltar en el recorrido lleva al último paso, y el recorrido se puede volver a abrir desde Ajustes."
   },
   "url": "https://github.com/idonatan/dalus-updates/releases/latest/download/dalus.apk",
-  "sha256": "efc1e9f0bbc201471c7ba1b0afc59573561287462664f41d0b9f553c8973a012"
+  "sha256": "416dbd0600a3a6bd12d9e13e917b1ed79e686e2197d04c862e1898dc9d8675d4"
 }
